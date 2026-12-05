@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Publidream · Gestionale</title>
+<meta name="description" content="Gestionale Publidream: calendario, impianti, preventivi, occupazioni, mezzi, assicurazioni, affissioni e obiettivi.">
+<meta name="theme-color" content="#060912">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="bg-fx" aria-hidden="true">
+  <div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div>
+  <div class="grid-lines"></div>
+</div>
+
+<div class="app" id="app">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#/">
+      <span class="brand-mark"><img src="img/logo.svg" alt=""></span>
+      <span class="brand-text"><b>PUBLIDREAM</b><small>Gestionale · 2027</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Sezioni"></nav>
+    <div class="sidebar-foot">
+      <div class="sync-state" id="syncState" title="Stato salvataggio"><span class="dot"></span><span class="txt">Salvato sul dispositivo</span></div>
+      <div class="user-card">
+        <div class="avatar" id="userAvatar">CD</div>
+        <div class="user-meta"><b id="userName">Cesare Deliguoro Agusto</b><small id="userRole">Titolare</small></div>
+        <button class="icon-btn sm" id="themeBtn" title="Tema chiaro / scuro"></button>
+      </div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn only-mobile" id="menuBtn" aria-label="Menu"></button>
+      <div class="page-head">
+        <h1 id="pageTitle">Calendario</h1>
+        <span id="pageSub" class="page-sub"></span>
+      </div>
+      <button class="search-trigger" id="searchBtn" aria-label="Cerca">
+        <span class="ico-search"></span><span class="st-text">Cerca impianti, clienti, targhe, azioni…</span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="top-actions">
+        <button class="icon-btn" id="bellBtn" aria-label="Avvisi"><span class="badge-count" id="bellCount" hidden>0</span></button>
+        <div class="quick-wrap">
+          <button class="btn btn-primary" id="quickBtn"><span class="ico-plus"></span><span class="qb-text">Nuovo</span></button>
+          <div class="quick-menu" id="quickMenu" hidden></div>
+        </div>
+      </div>
+    </header>
+    <section class="view" id="view" tabindex="-1"></section>
+  </main>
+
+  <nav class="bottom-nav" id="bottomNav" aria-label="Navigazione rapida"></nav>
+</div>
+
+<div id="modal-root"></div>
+<div id="drawer-root"></div>
+<div id="toast-root"></div>
+<div id="palette-root"></div>
+<div id="lock-root"></div>
+<div id="print-area"></div>
+
+<script src="assets/js/dati-iniziali.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/avvisi.js"></script>
+<script src="assets/js/pagina-calendario.js"></script>
+<script src="assets/js/pagine-impianti.js"></script>
+<script src="assets/js/pagine-gestione.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
